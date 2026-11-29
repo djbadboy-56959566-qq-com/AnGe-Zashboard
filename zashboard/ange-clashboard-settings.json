@@ -58,7 +58,7 @@
   "config/proxy-sort-type": "latencyasc",
   "config/group-proxies-by-provider": "true",
   "config/connection-history-auto-cleanup-interval": "month",
-  "config/auto-import-settings": "false",
+  "config/auto-import-settings": true,
   "config/proxy-chain-direction": "normal",
   "config/settings-menu-order": "[\"generalSettings\",\"overviewSettings\",\"connectionSettings\",\"backendSettings\",\"proxySettings\"]",
   "config/show-ip-and-connection-info": "true",
